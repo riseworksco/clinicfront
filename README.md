@@ -16,6 +16,10 @@ github-pages build --source docs --destination "$preview"
 python3 -m http.server 8000 --bind 127.0.0.1 --directory "$preview"
 ```
 
+## Epic integration
+
+[Epic integration](epic-integration/) contains a Python HTTP request example and its original [Apache-2.0 license](epic-integration/LICENSE). Credentials, endpoint and patient ID are placeholders; importing or running the module attempts network requests. No working Epic integration or clinical validation is supplied. The nested publishing workflow is inactive in ClinicFront; its [GitHub template notice](EPIC-INTEGRATION-NOTICE.md) is retained separately.
+
 ## Document service
 
 [DocumentService](documentservice/) contains Python code for assessment forms and PDF generation. From the repository root, run `cd documentservice` so the relative paths in `json2pdf.py` resolve there. The Django code requires an external `assessment` package and templates.
