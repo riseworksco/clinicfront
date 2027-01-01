@@ -12,6 +12,10 @@ github-pages build --source docs --destination "$preview"
 python3 -m http.server 8000 --bind 127.0.0.1 --directory "$preview"
 ```
 
+## Document service
+
+[DocumentService](documentservice/) contains Python code for assessment forms and PDF generation. From the repository root, run `cd documentservice` so the relative paths in `json2pdf.py` resolve there. The Django code requires an external `assessment` package and templates.
+
 ## Competitor Analysis
 
 https://www.ycombinator.com/companies/somn
