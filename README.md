@@ -1,5 +1,9 @@
 # clinicfront
 
+## HIPAAPipeline
+
+[HIPAAPipeline](hipaapipeline/) contains the original repository README and GitHub workflow definitions. No application pipeline is included.
+
 ## Documentation
 
 [SOJO overview](docs/README.md) · [Find a therapist](docs/Find_A_Therapist.md)
