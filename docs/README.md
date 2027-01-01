@@ -1,10 +1,12 @@
-# SOJO: A Machine Learning Powered platform for Music Therapists 
+# SOJO: A Machine Learning Powered platform for Music Therapists
 
 We make music-therapist-patient interactions easier before, between, and after sessions.
 
+[Find a therapist](Find_A_Therapist.md)
+
 ## Team
 
-![image](https://github.com/chenyuan99/Music-Therapy-API/assets/25518100/3ca6646b-eee8-474e-a574-dd530d344190)
+![SOJO team and advisor](assets/team.png)
 
 ## Related Project
 
@@ -35,7 +37,7 @@ prompt_message = "You are a music therapist. you are about treat {$patient name}
 '''
 ## Chat
 
-![image](https://github.com/chenyuan99/Music-Therapy-API/assets/25518100/13143a27-531f-4a0c-a7c8-188cdd194545)
+![SOJO chat demo in Microsoft Teams](assets/chat.png)
 
 ## Awards
 

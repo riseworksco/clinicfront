@@ -1,0 +1,5 @@
+repository: riseworksco/clinicfront
+github:
+  source:
+    branch: main
+    path: /docs
