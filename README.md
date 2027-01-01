@@ -20,6 +20,10 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory "$preview"
 
 [DocumentService](documentservice/) contains Python code for assessment forms and PDF generation. From the repository root, run `cd documentservice` so the relative paths in `json2pdf.py` resolve there. The Django code requires an external `assessment` package and templates.
 
+## medpadLLM
+
+[medpadLLM](medpadLLM/) preserves the original repository README and [Apache-2.0 license](medpadLLM/LICENSE). The source contains no application code, model, workflows or test suite.
+
 ## Therapist prompts
 
 [Therapist copilot prompts](therapist-copilot-promps/) contains the original prompt example, GPT link and [Apache-2.0 license](therapist-copilot-promps/LICENSE). The prompt and contributing files are currently placeholders.
